@@ -59,7 +59,7 @@ export function drawGust(ctx, bellows, band, label) {
     ctx.fillStyle = '#46505c';
     ctx.font = '600 18px Georgia, serif';
     ctx.textAlign = 'center';
-    ctx.fillText('gust washes prints · footsteps masked', cx + 128, 432);
+    ctx.fillText('bellows sweep washes prints · footsteps masked', cx + 128, 432);
   }
   ctx.restore();
   drawBellows(ctx, bellows, band.phase);

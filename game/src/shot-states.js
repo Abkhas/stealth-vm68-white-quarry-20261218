@@ -64,7 +64,8 @@ export function crankState(now) {
   s.courier = { x: 560, y: 392, carrying: true };
   s.wardens = [
     { name: 'IVO', x: 700, y: 210, angle: Math.atan2(392 - 210, 332 - 700), waryNow: 76 },
-    { name: 'PETRA', x: 856, y: 356, angle: Math.PI * 0.92, waryNow: 52, scale: 0.78, coneLength: 300, hotEdge: null },
+    { name: 'PETRA', x: 848, y: 372, angle: Math.PI * 0.92, waryNow: 52, scale: 0.95, coneLength: 330, hotEdge: null, turnLabel: 'turns 1.9s' },
+    { name: 'BRAM', x: 664, y: 512, angle: Math.PI * 1.15, waryNow: 38, scale: 0.8, coneLength: 260, hotEdge: null, turnLabel: 'nods 2.3s' },
   ];
   s.signs = [{ x: 228, y: 540, w: 272, text: '3 WAIT gust 2.6s · toll −$20' }];
   s.trail = trailFrom([
@@ -107,7 +108,8 @@ export function postingState(now) {
   ];
   s.wardens = [
     { name: 'IVO', x: 520, y: 196, angle: Math.atan2(420 - 196, 330 - 520), waryNow: 44, coneLength: 420, hotEdge: null },
-    { name: 'BRAM', x: 760, y: 470, angle: Math.PI * 1.08, waryNow: 38, scale: 0.85, coneLength: 340, hotEdge: null },
+    { name: 'BRAM', x: 760, y: 470, angle: Math.PI * 1.08, waryNow: 38, scale: 1, coneLength: 340, hotEdge: null, turnLabel: 'nods 2.3s' },
+    { name: 'SELLA', x: 300, y: 196, angle: Math.PI * 0.4, waryNow: 24, scale: 0.9, coneLength: 240, hotEdge: null, turnLabel: 'asleep Zzz' },
   ];
   s.belief = { x: 330, y: 430, postX: 520, postY: 196, draggedUntil: 0, routeChanged: true };
   s.courier = { x: 796, y: 306, carrying: true };

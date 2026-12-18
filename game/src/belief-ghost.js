@@ -43,7 +43,7 @@ export function drawGhost(ctx, belief, wardenName) {
   ctx.fillStyle = '#3a404a';
   ctx.font = '600 16px Georgia, serif';
   ctx.textAlign = 'center';
-  ctx.fillText('route changed', (x + belief.postX) / 2, Math.max(y, belief.postY) + 92);
+  ctx.fillText(`${wardenName} remembers · route changed`, (x + belief.postX) / 2, Math.max(y, belief.postY) + 92);
   ctx.restore();
 
   // dotted outline of the courier he imagines

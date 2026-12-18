@@ -139,7 +139,7 @@ export function drawNearMiss(ctx, x, y) {
   ctx.fillStyle = '#2e333c';
   ctx.font = '700 20px Georgia, serif';
   ctx.textAlign = 'center';
-  ctx.fillText('NEAR MISS — wary cools 76% → 18%', x, y);
+  ctx.fillText('NEAR MISS — wary cools 76% → 18% in 6s', x, y);
 }
 
 // The cover state, ~40% through a crossing: cone dying on the screen,

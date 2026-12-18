@@ -106,6 +106,10 @@ export function drawWarden(ctx, warden, scale) {
   ctx.fillText(`${Math.round(warden.waryNow)}%`, 0, 62);
   ctx.font = '700 17px Georgia, serif';
   ctx.fillText(warden.name, 0, -68);
+  if (warden.turnLabel) {
+    ctx.font = '600 15px Georgia, serif';
+    ctx.fillText(warden.turnLabel, 0, 82);
+  }
   ctx.restore();
 }
 
